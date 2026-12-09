@@ -22,6 +22,21 @@
   const selected = () => (store.sel && store.sel.length ? store.sel.filter((k) => TOPICS[k]) : topicKeys.slice());
   const poolFor = (keys) => QUESTIONS.filter((q) => keys.includes(q.topic));
 
+  // Egen bekräftelsedialog (confirm() fungerar inte i alla inbäddade miljöer)
+  function ask(msg, ok = "OK") {
+    return new Promise((res) => {
+      const o = document.createElement("div");
+      o.style.cssText = "position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px;z-index:50";
+      o.innerHTML = `<div class="card" role="dialog" aria-modal="true" style="max-width:380px;width:100%"><p style="margin:0 0 14px">${esc(msg)}</p><div class="row" style="justify-content:flex-end"><button data-v="0">Avbryt</button><button class="primary" data-v="1">${esc(ok)}</button></div></div>`;
+      const done = (v) => { document.removeEventListener("keydown", onKey, true); o.remove(); res(v); };
+      const onKey = (e) => { if (e.key === "Escape") { e.stopPropagation(); done(false); } };
+      o.querySelectorAll("button").forEach((b) => (b.onclick = () => done(b.dataset.v === "1")));
+      document.addEventListener("keydown", onKey, true);
+      document.body.appendChild(o);
+      o.querySelector(".primary").focus();
+    });
+  }
+
   let session = null;
   let keyHandler = null;
   const setKeys = (fn) => { if (keyHandler) document.removeEventListener("keydown", keyHandler); keyHandler = fn; if (fn) document.addEventListener("keydown", fn); };
@@ -90,7 +105,7 @@
       startTest(n ? pool.slice(0, n) : pool);
     };
     $app.querySelector("#rev").onclick = () => startLearn(QUESTIONS.filter(missed), "Repetera felsvar");
-    $app.querySelector("#reset").onclick = () => { if (confirm("Nollställa all sparad framgång?")) { store.stats = {}; save(); home(); } };
+    $app.querySelector("#reset").onclick = async () => { if (await ask("Nollställa all sparad framgång?", "Nollställ")) { store.stats = {}; save(); home(); } };
     upd();
   }
 
@@ -216,13 +231,13 @@
     const pick = (i) => { it.pick = i; paint(); };
     paint();
     $app.querySelectorAll(".opt").forEach((b) => (b.onclick = () => pick(+b.dataset.i)));
-    $app.querySelector("#quit").onclick = () => { if (confirm("Avsluta provet utan att lämna in?")) home(); };
+    $app.querySelector("#quit").onclick = async () => { if (await ask("Avsluta provet utan att lämna in?", "Avsluta")) home(); };
     $app.querySelector("#prev").onclick = () => { s.i--; testShow(); };
     const nx = $app.querySelector("#next"); if (nx) nx.onclick = () => { s.i++; testShow(); };
     const fin = $app.querySelector("#fin");
-    if (fin) fin.onclick = () => {
+    if (fin) fin.onclick = async () => {
       const un = s.items.filter((x) => x.pick === null).length;
-      if (!un || confirm(`${un} frågor är obesvarade. Lämna in ändå?`)) testDone();
+      if (!un || (await ask(`${un} frågor är obesvarade. Lämna in ändå?`, "Lämna in"))) testDone();
     };
     setKeys((e) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
