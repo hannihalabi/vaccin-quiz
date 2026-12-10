@@ -27,6 +27,7 @@
 
   const ITEMS = [
     ...QUESTIONS.map((q) => ({ id: q.id, type: "mcq", mod: isHist(q.q) ? "hist" : topicMod[q.topic], q: q.q, answer: q.correct, wrong: q.wrong, expl: q.expl, page: q.page })),
+    ...namnFragor().map((n) => ({ ...n, type: "mcq", mod: "namn" })),
     ...FALL.map(([mod, q, a]) => ({ id: "f" + hash(q), type: "card", mod, q: q.replace(/^FALL:\s*/, ""), answer: a })),
   ];
   const itemsOf = (key) => {
@@ -189,7 +190,7 @@
         <b class="h">✗ Inte riktigt</b>
         <div>Rätt svar: <b>${esc(q.answer)}</b></div>
         ${q.expl ? `<div class="ex">${esc(q.expl)}</div>` : ""}
-        <div class="pg">Lathunden s. ${q.page}</div>
+        ${q.page ? `<div class="pg">Lathunden s. ${q.page}</div>` : ""}
         ${figBlock(q.mod)}
         <button class="primary cont" id="cont">Fortsätt</button>
         <p class="hint">Tryck var som helst eller Enter för att fortsätta</p></div>`;

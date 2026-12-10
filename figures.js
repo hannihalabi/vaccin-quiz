@@ -6,6 +6,7 @@
 //   { rules: [["A", "B", "regel"]] }                 A + B → regel
 //   { facts: [["stort", "förklaring"]] }             faktarutor
 //   { steps: ["...", "..."] }                        numrerad checklista
+//   { tbl: [["namn", "skyddar mot", "typ"]] }        namnlista
 const FIGURES = {
   grund: { title: "Intervall & samvaccination", lead: "De regler som återkommer i alla moduler.", blocks: [
     { rules: [
@@ -319,6 +320,11 @@ const FIGURES = {
   ] },
 };
 FIGURES.slut = FIGURES.fam;
+FIGURES.namn = { title: "Vaccinnamn – vad skyddar de mot?", lead: "Preparatnamn, sjukdom och om vaccinet är levande. Levande vaccin är markerade i magenta.", blocks: [
+  ...[...new Set(VACCINNAMN.map((v) => v[4]))].flatMap((g) => [{ h: g }, { tbl: VACCINNAMN.filter((v) => v[4] === g).map((v) => [v[0], v[1], v[2]]) }]),
+  { h: "Förkortningar" },
+  { tbl: FORKORTNINGAR.map(([f, b]) => [f, b, ""]) },
+] };
 
 function renderFigure(key) {
   const f = FIGURES[key];
@@ -338,6 +344,7 @@ function renderFigure(key) {
     }
     if (b.rules) return `<div class="frules">${b.rules.map(([a, c, r]) => `<div class="fru"><span class="pill">${e(a)}</span><span class="op">+</span><span class="pill">${e(c)}</span><span class="op">→</span><span class="res">${e(r)}</span></div>`).join("")}</div>`;
     if (b.facts) return `<div class="ffacts">${b.facts.map(([a, s]) => `<div class="ff"><b>${e(a)}</b><span>${e(s)}</span></div>`).join("")}</div>`;
+    if (b.tbl) return `<div class="ftbl">${b.tbl.map(([a, m, ty]) => `<div class="ft-row"><b>${e(a)}</b><span>${e(m)}</span>${ty ? `<em class="${ty === "Levande" ? "live" : ""}">${e(ty)}</em>` : "<em></em>"}</div>`).join("")}</div>`;
     if (b.steps) return `<ol class="fsteps">${b.steps.map((s) => `<li>${e(s)}</li>`).join("")}</ol>`;
     return "";
   };

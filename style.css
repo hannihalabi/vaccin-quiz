@@ -159,7 +159,13 @@ button.wide{width:100%}
 .fsteps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
 .fsteps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start}
 .fsteps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:700}
+.ftbl{display:grid;margin:0 0 6px;border-top:1px solid var(--line)}
+.ft-row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em;gap:4px 14px;padding:8px 2px;border-bottom:1px solid var(--line);font-size:15px;align-items:baseline}
+.ft-row em{font-style:normal;font-size:13px;color:var(--mut);text-align:right}
+.ft-row em.live{color:var(--acc);font-weight:600}
 @media (max-width:600px){
+  .ft-row{grid-template-columns:minmax(0,1fr) auto}
+  .ft-row span{grid-column:1/-1;grid-row:2;color:var(--mut)}
   .ftl-line{grid-template-columns:1fr;gap:10px}
   .ftl-line li{padding:0 0 0 28px;min-height:18px}
   .ftl-line li::before{top:14px;bottom:-14px;left:6px;right:auto;width:3px;height:auto}

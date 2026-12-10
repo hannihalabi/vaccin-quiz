@@ -1,6 +1,6 @@
 // Exporterar frågebanken till Quizlet-format: Fråga<TAB>Svar, ett kort per rad.
 // Kör: node quizlet/src/export.mjs
-// Källor: questions.js (lathundsfrågor), fall.js (fallfrågor), modules.js (modulindelning)
+// Källor: questions.js (lathundsfrågor), fall.js (fallfrågor), vaccinnamn.js (namnmodulen), modules.js (modulindelning)
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -13,9 +13,9 @@ const out = join(here, "..");
 // Läs questions.js (webbläsarskript) i en sandlåda
 const ctx = {};
 vm.createContext(ctx);
-const src = ["questions.js", "modules.js", "fall.js"].map((f) => readFileSync(join(root, f), "utf8")).join("\n");
-vm.runInContext(src + "\nthis.RAW = RAW; this.TOPICS = TOPICS; this.MODULES = MODULES; this.FALL = FALL; this.isHist = isHist;", ctx);
-const { RAW, TOPICS, FALL, isHist } = ctx;
+const src = ["questions.js", "modules.js", "fall.js", "vaccinnamn.js"].map((f) => readFileSync(join(root, f), "utf8")).join("\n");
+vm.runInContext(src + "\nthis.RAW = RAW; this.TOPICS = TOPICS; this.MODULES = MODULES; this.FALL = FALL; this.isHist = isHist; this.namnFragor = namnFragor;", ctx);
+const { RAW, TOPICS, FALL, isHist, namnFragor } = ctx;
 const MODULER = ctx.MODULES.filter((m) => !m.allaFall);
 
 // Frågor som bara fungerar med svarsalternativ → omformulerade som kort
@@ -59,6 +59,7 @@ for (const [topic, q, correct, , , , expl, page] of RAW) {
   if (!mod) throw new Error("Ämne utan modul: " + topic);
   fakta[mod.key].push(line);
 }
+for (const n of namnFragor()) fakta.namn.push(check(clean(n.q), clean(n.answer) + (n.expl ? ` — ${clean(n.expl)}` : "") + " [Vaccinnamn]"));
 const allaFall = [];
 for (const [key, q, a] of FALL) {
   if (!fall[key]) throw new Error("Okänd modul i fall.mjs: " + key);
@@ -84,4 +85,4 @@ writeFileSync(join(out, "moduler", "index.json"), JSON.stringify(index, null, 1)
 write("1_fall_bakjour.txt", allaFall);
 write("2_lathund_praktiskt.txt", praktiska);
 write("3_lathund_historik_statistik.txt", trivia);
-write("alla_fragor.txt", [...allaFall, ...praktiska, ...trivia]);
+write("alla_fragor.txt", [...allaFall, ...praktiska, ...fakta.namn, ...trivia]);
