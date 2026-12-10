@@ -1,12 +1,22 @@
 # VaccinQuiz
 
-Quizlet-liknande flervalsövning (MCQ) baserad på *VaccinDirekt Lathund Vaccinationer* (uppdaterad 27/11/2026).
+Quizlet-liknande övning i praktisk vaccinologi, baserad på *VaccinDirekt Lathund Vaccinationer* (uppdaterad 27/11/2026).
 
-- 392 frågor i 22 ämnen, med förklaring och sidhänvisning till lathunden
-- **Lär dig**: frågor återkommer tills du svarat rätt 2 gånger i rad
-- **Prov**: valfritt antal frågor, rättas i slutet med genomgång
-- **Repetera felsvar**
+- **22 moduler i studieordning**: grunder → resevaccin → svenska program → vuxna & riskgrupper → särskilda patienter → blandade fall
+- 392 flervalsfrågor från lathunden + 118 fallfrågor för bakjour (familjer, graviditet, immunsuppression, luringar)
+- **Lär dig**: rätt svar går direkt vidare, fel svar visar facit och förklaring. Fallfrågor är flashcards (Visa svar → Kunde / Kunde inte)
+- **Spårning**: varje fråga är *ny*, *pågår* eller *sitter* (rätt två gånger i rad); en modul bockas av när alla dess frågor sitter
+- **Översiktsbild** för varje modul (scheman, fönster, intervallregler)
+- **Prov** per modul, repetera felsvar, slumpat prov
 - Framgång sparas i webbläsaren (localStorage). Ren statisk sajt – ingen build behövs.
+
+| Fil | Innehåll |
+|---|---|
+| `modules.js` | Modulindelning och studieordning |
+| `questions.js` | Lathundens flervalsfrågor |
+| `fall.js` | Fallfrågor (modulnyckel, fråga, svar) |
+| `figures.js` | Översiktsbilder per modul |
+| `quizlet/` | Samma frågor exporterade till Quizlet (`node quizlet/src/export.mjs`) |
 
 Kör lokalt: öppna `index.html`, eller `npx serve .`
 

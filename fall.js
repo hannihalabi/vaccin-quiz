@@ -1,6 +1,6 @@
 // Fallbaserade bakjoursfrågor (praktisk vaccinologi) – byggda på samma lathund som questions.js.
-// Format: [modul, fråga, svar] – modulnycklar se MODULER i export.mjs. Inga tabbar/radbrytningar i texten – export-skriptet kontrollerar det.
-export const FALL = [
+// Format: [modul, fråga, svar] – modulnycklar se MODULES i modules.js. Inga tabbar/radbrytningar i texten – export-skriptet kontrollerar det.
+const FALL = [
 // ───────── FAMILJER ─────────
 ["fam", "FALL: Familj på 4 ska till Ghana (krav på gula febern-intyg) om 3 veckor: pappa 36 år, mamma 34 år som helammar en 5 månader gammal bebis, dotter 3 år. Vem kan få Stamaril?",
  "Pappa: ja, 1 dos (livslångt, giltigt från dag 10). Dotter 3 år: ja, 1 dos (≥2 år → livslångt). Bebis 5 mån: nej (<9 mån) → undantagsintyg/avråd. LURINGEN: mamman ammar ett barn <9 mån → Stamaril ges EJ (överföring via bröstmjölk). Hade barnet varit ≥9 mån hade mamman kunnat vaccineras. Avråd/skjut resan eller undantagsintyg + strikt myggskydd. Glöm inte malariaprofylax."],

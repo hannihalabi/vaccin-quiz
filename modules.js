@@ -1,0 +1,55 @@
+// Studieplan: grunder → vaccin för vaccin → särskilda patienter → blandade fall.
+// Används av app.js (webbplatsen) och quizlet/src/export.mjs (Quizlet-filer).
+// topics = ämnesnycklar i questions.js; fallfrågor i fall.js har modulnyckeln först.
+const MODULES = [
+  { steg: "Steg 1 – Grunderna", nr: "01", key: "grund", namn: "Grundprinciper & samvaccination", topics: ["allm", "sam"] },
+  { steg: "Steg 2 – Resevaccin", nr: "02", key: "hep", namn: "Hepatit A & B", topics: ["hep"] },
+  { steg: "Steg 2 – Resevaccin", nr: "03", key: "tyf", namn: "Tyfoid, kolera & ETEC", topics: ["tyf"] },
+  { steg: "Steg 2 – Resevaccin", nr: "04", key: "gul", namn: "Gula febern & japansk encefalit", topics: ["gul"] },
+  { steg: "Steg 2 – Resevaccin", nr: "05", key: "rab", namn: "Rabies", topics: ["rab"] },
+  { steg: "Steg 2 – Resevaccin", nr: "06", key: "men", namn: "Meningokocker", topics: ["men"] },
+  { steg: "Steg 2 – Resevaccin", nr: "07", key: "den", namn: "Dengue, chikungunya & mpox", topics: ["den"] },
+  { steg: "Steg 2 – Resevaccin", nr: "08", key: "rad", namn: "Reserådgivning & rekommendationsgrad", topics: ["rad"] },
+  { steg: "Steg 3 – Svenska program", nr: "09", key: "tbe", namn: "TBE", topics: ["tbe"] },
+  { steg: "Steg 3 – Svenska program", nr: "10", key: "barn", namn: "Barnvaccinationsprogrammet", topics: ["barn"] },
+  { steg: "Steg 3 – Svenska program", nr: "11", key: "dtp", namn: "Difteri, stelkramp, kikhosta & polio", topics: ["dtp"] },
+  { steg: "Steg 3 – Svenska program", nr: "12", key: "mpr", namn: "MPR & vattkoppor", topics: ["mpr"] },
+  { steg: "Steg 3 – Svenska program", nr: "13", key: "hpv", namn: "HPV", topics: ["hpv"] },
+  { steg: "Steg 3 – Svenska program", nr: "14", key: "tb", namn: "PPD & BCG", topics: ["tb"] },
+  { steg: "Steg 4 – Vuxna & riskgrupper", nr: "15", key: "inf", namn: "Influensa", topics: ["inf"] },
+  { steg: "Steg 4 – Vuxna & riskgrupper", nr: "16", key: "pne", namn: "Pneumokocker", topics: ["pne"] },
+  { steg: "Steg 4 – Vuxna & riskgrupper", nr: "17", key: "bal", namn: "Bältros", topics: ["bal"] },
+  { steg: "Steg 4 – Vuxna & riskgrupper", nr: "18", key: "cov", namn: "Covid-19 & RSV", topics: ["cov"] },
+  { steg: "Steg 5 – Särskilda patienter", nr: "19", key: "grav", namn: "Graviditet & amning", topics: ["grav"] },
+  { steg: "Steg 5 – Särskilda patienter", nr: "20", key: "sar", namn: "Immunsuppression, blödning & allergi", topics: ["sar", "all"] },
+  { steg: "Steg 6 – Slutprov", nr: "21", key: "fam", namn: "Blandade familjefall", topics: [] },
+  { steg: "Steg 6 – Slutprov", nr: "22", key: "slut", namn: "Alla fall blandade", topics: [], allaFall: true },
+];
+
+// Historik, årtal och statistik – inte praktiskt för bakjour → egen extramodul ("hist")
+const HIST_PREFIX = [
+  "Vem utvecklade den inaktiverade poliovaccinet",
+  "När deklarerades vild polio typ 2",
+  "Sedan vilket år har Sverige varit fritt från polio",
+  "När infördes det acellulära kikhostevaccinet",
+  "Vilken produkt användes historiskt vid misstänkt tetanus",
+  "Hur mycket minskade Shingrix incidensen",
+  "Var utvecklades HPV-vaccinet",
+  "När fasades Gardasil (4-valent) ut",
+  "Vilka födda erbjöds HPV-vaccination i BVP sedan 2010",
+  "Hur mycket lägre är risken för livmoderhalscancer",
+  "Vad visar långtidsstudier om skyddet efter HPV",
+  "Vem utvecklade tuberkulin",
+  "När upphörde allmän BCG-vaccination",
+  "Från när finns ett nationellt vaccinationsprogram mot pneumokocker",
+  "Hur många stammar täckte det första konjugerade pneumokockvaccinet",
+  "När slutade VaccinDirekt erbjuda Pneumovax",
+  "Vilken är effekten av Arexvy första säsongen",
+  "Hur mycket av alla hepatocellulära cancrar",
+  "När infördes Hep B i barnvaccinationsprogrammet",
+  "Vem utvecklade första rabiesvaccinet",
+  "Hur stor andel av de som blir infekterade av JE",
+  "Vilken bakgrund har Stamarils vaccinutveckling",
+  "Vilka tre aspekter ska man tänka på vid gula febern",
+];
+const isHist = (q) => HIST_PREFIX.some((p) => q.startsWith(p));

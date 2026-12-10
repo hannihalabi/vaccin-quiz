@@ -13,9 +13,9 @@ Kort i formatet `Fråga<TAB>Svar`, ett kort per rad.
 **Importera i Quizlet:** Skapa set → *Importera* → klistra in filens innehåll →
 "Mellan term och definition": **Tabb**, "Mellan kort": **Ny rad**.
 
-Modulindelningen styrs av `MODULER` i `src/export.mjs`; varje fallfråga i `src/fall.mjs` har en modulnyckel först.
+Samma källfiler som webbplatsen: `modules.js` (modulindelning), `questions.js` (lathundsfrågor) och `fall.js` (fallfrågor, modulnyckel först).
 
-**Uppdatera efter ändringar** i `questions.js` eller `src/fall.mjs`:
+**Uppdatera efter ändringar** i någon av dem:
 
 ```bash
 node quizlet/src/export.mjs

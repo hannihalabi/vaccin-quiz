@@ -3,22 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VaccinQuiz – plugga lathunden</title>
-<meta name="claude:search" content="Flervalsquiz i Quizlet-stil för att plugga vaccinationer och resemedicin. Välj ämnen och kör Lär dig (frågor återkommer tills de sitter), Prov med facit eller Repetera felsvar. Ljust och mörkt tema, framgång sparas i webbläsaren.">
-<meta name="description" content="Öva på VaccinDirekts lathund för vaccinationer med flervalsfrågor i Quizlet-stil.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💉</text></svg>">
+<title>VaccinQuiz – vaccinologi, en modul i taget</title>
+<meta name="claude:search" content="Studieplan och quiz i Quizlet-stil för praktisk vaccinologi, uppdelad i 22 moduler från grunder till blandade patientfall. Man startar en modul och svarar på flervalsfrågor som går direkt vidare vid rätt svar, och fallfrågor som flashcards; framgången spåras per fråga och modul. Varje modul har en översiktsbild med scheman och intervall.">
+<meta name="description" content="Plugga praktisk vaccinologi en modul i taget: flervalsfrågor och bakjoursfall med spårning i Quizlet-stil.">
+<meta name="theme-color" content="#0b1f4b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1f4b'/><path d='M30 70l40-40M58 22l20 20M46 34l20 20M38 62l-8 8' stroke='%23e0115f' stroke-width='9' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#" id="brand">💉 VaccinQuiz</a>
+  <a class="brand" href="#" id="brand">VaccinQuiz</a>
   <span class="sub">Lathund vaccinationer · uppdaterad 27/11/2026</span>
 </header>
 <main id="app" aria-live="polite"></main>
 <footer class="foot">
-  Inofficiellt övningsmaterial baserat på lathunden. Kontrollera alltid mot aktuell lathund/FASS och ring bakjour vid osäkerhet.
+  Inofficiellt övningsmaterial baserat på lathunden. Kontrollera alltid mot aktuell lathund och FASS, och ring bakjour vid osäkerhet.
 </footer>
 <script src="questions.js"></script>
+<script src="modules.js"></script>
+<script src="fall.js"></script>
+<script src="figures.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
