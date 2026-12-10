@@ -1,0 +1,16 @@
+Hur ges Triaxis/DiTeKi/Boostrix och från vilken ålder?	IM, skall EJ ges SC; från 4 år [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Hur länge ger difteri- respektive stelkrampsvaccinet minst skydd?	Minst 20 år — Pertussis: skydd minst 5 år. [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Hur länge varar skyddet efter pertussisvaccin (minst)?	5 år — Vård- och barnomsorgspersonal kan boostras var 5:e år efter individuell bedömning. [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Vilka vacciner ska inte ges EFTER booster med tetanus-/difteritoxid pga minskat antikroppssvar?	Nimenrix och Menveo — De ska ges 4 veckor innan eller samtidigt som tetanusinnehållande vaccin. [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Från vilken graviditetsvecka rekommenderas kikhostevaccination (FHM)?	Vecka 17 (16+0) till 38 (37+6) [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Vilket kikhostevaccin är val för gravida?	Triaxis [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Syftet med kikhostevaccination av gravida är att barnet ska skyddas fram till…	Första dosen som ges på BVC vid 3 månaders ålder — Rekommenderas sedan 2022. VD har avtal med Stockholm och Uppsala om kostnadsfri vaccination av gravida. [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Vilket vaccin får INTE ges samtidigt med kikhostevaccin – 14 dagar ska gå mellan doserna?	Abrysvo [Difteri, stelkramp, kikhosta & polio, lathund s. 14]
+Hur ges Imovax Polio?	IM (SC likvärdigt skydd), från 2 månaders ålder [Difteri, stelkramp, kikhosta & polio, lathund s. 15]
+Hur många doser polio ger livslångt skydd?	4 doser — Man kan dock vara smittbärare; för att förhindra att resenär blir smittbärare rekommenderas en färsk vaccindos polio. [Difteri, stelkramp, kikhosta & polio, lathund s. 15]
+Vilka länder nämns där vild polio typ 1 finns?	Pakistan, Afghanistan, Malawi, Mocambique [Difteri, stelkramp, kikhosta & polio, lathund s. 15]
+Vid vistelse >4 veckor i land med risk för spridning av vild/vaccinderiverad polio typ 1 (Afghanistan, Pakistan) – vad gäller?	KRÄVER poliovaccin inte äldre än 12 månader oavsett antal doser; intyg krävs — Barn ska vara grundvaccinerade med minst 2 doser. [Difteri, stelkramp, kikhosta & polio, lathund s. 15]
+Hur görs grundimmunisering av vuxna med Tetravac?	Månad 0, 1, 6 och 4 år — Boostrix-Polio ≥3 år; Tetravac ≥2 mån. Båda vårdnadshavare måste skriftligt samtycka vid grundvaccination av barn; dokument sparas 10 år. [Difteri, stelkramp, kikhosta & polio, lathund s. 15]
+Vad bör ges till vuxna som behöver fylla på sitt dTp samt behöver skydd mot polio?	Boostrix Polio [Difteri, stelkramp, kikhosta & polio, lathund s. 15]
+FALL: Kvinna 70 år (4 poliodoser som barn) ska på 2 veckors rundresa i Pakistan. Behöver hon polio?	Kravet (dos ≤12 mån + intyg) gäller vistelse >4 v. Vid 2 v finns inget krav, men en färsk dos rekommenderas för att inte bli smittbärare (4 doser ger livslångt skydd mot sjukdom men man kan bära smitta). dTp-booster om >20 år.
+FALL: Trädgårdsmästare med jordigt sticksår. Fullvaccinerad som barn, senaste stelkrampsdos för 25 år sedan.	Stelkramps-PEP görs på mottagningen → ge dTp-booster (difteri/stelkramp skyddar minst 20 år; boost var 20:e år). Ovaccinerad person med smutsigt sår → vaccin + tetanusimmunglobulin (akutmottagning) och starta grundserie.

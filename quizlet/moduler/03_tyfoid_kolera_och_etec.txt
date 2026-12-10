@@ -1,0 +1,34 @@
+Hur ges Vivotif och schema?	Oralt kapslar, dag 0, 2, 4 — Levande vaccin, ≥5 år. [Tyfoid, kolera & ETEC, lathund s. 34]
+Hur förvaras Vivotif?	Kylskåp, får fryses ej, max 24 timmar utanför kylskåp [Tyfoid, kolera & ETEC, lathund s. 34]
+Vad ska hela Vivotif-intaget vara klart före avresa?	Minst en vecka före — Tidsbrist och hög risk: 5 dagar innan. [Tyfoid, kolera & ETEC, lathund s. 34]
+När ges boosterdos Vivotif?	Efter 3 år (högrisk efter 1 år) [Tyfoid, kolera & ETEC, lathund s. 34]
+Vilket maximalt avstånd mellan Vivotif-doser gäller?	3 veckor – går det längre måste man börja om från början [Tyfoid, kolera & ETEC, lathund s. 34]
+Vilka patienter ska inte använda Vivotif?	Galaktosintolerans, laktasbrist, glukos-galaktosmalabsorption, fruktosintolerans, sukras-isomaltasbrist, immunsupprimerade, under 5 år [Tyfoid, kolera & ETEC, lathund s. 34]
+Hur ges Typhim Vi?	IM (i undantag djup SC), ≥2 år, 1 dos — Immunitet ca 2 v efter vaccination. [Tyfoid, kolera & ETEC, lathund s. 34]
+Hur länge ger Typhim Vi tillförlitligt skydd?	3 år — Ges max 4 gånger pga hyporespons. [Tyfoid, kolera & ETEC, lathund s. 34]
+Skyddar tyfoidvaccin mot paratyfoid och icke-tyfoid salmonella?	Typhim Vi ger INGET skydd mot paratyphi A/B eller icke-tyfoidsalmonella (Vivotif ger viss korsimmunitet vid paratyphi) [Tyfoid, kolera & ETEC, lathund s. 34]
+Vilket tyfoidvaccin är förstahandsval vid graviditet?	TyphimVi — Vivotif vid graviditet: jourordination. [Tyfoid, kolera & ETEC, lathund s. 34]
+Hur ges Dukoral och vem blandar?	Orala, behöver blandas av kund — Dukoral är inaktiverat. [Tyfoid, kolera & ETEC, lathund s. 35]
+Hur förvaras Dukoral?	Kylskåp, ej frysas, max 2 veckor i rumstemperatur [Tyfoid, kolera & ETEC, lathund s. 35]
+Vilket schema har Dukoral för kolera vuxna?	Två doser, dag 0/7 — Barn 2–5 år: tre doser 0/7/14. [Tyfoid, kolera & ETEC, lathund s. 35]
+Hur länge skyddar Dukoral mot kolera vuxna respektive barn 2–5 år?	Vuxna: 2 år; barn 2–5: 6 månader [Tyfoid, kolera & ETEC, lathund s. 35]
+Vad är Dukorals skydd mot ETEC?	Ca 3 månader, ca 60 % (off-label) [Tyfoid, kolera & ETEC, lathund s. 35]
+Hur ges Dukoral till barn 2–5 år?	Hälften av buffertlösningen hälls bort, resten (75 ml) blandas med hela innehållet i vaccinflaskan [Tyfoid, kolera & ETEC, lathund s. 35]
+När bör Dukoral och Vivotif tas före avresa om tid finns?	Vivotif 3 veckor, Dukoral 2 (och 1) vecka innan avresa [Tyfoid, kolera & ETEC, lathund s. 35]
+Vad är Vaxchora?	Levande oralt koleravaccin, 1 dos, från 2 år — Booster efter 2 år. [Tyfoid, kolera & ETEC, lathund s. 36]
+Hur länge får Vaxchora vara i rumstemperatur?	Max 12 timmar — Kylskåp, ej frysas. [Tyfoid, kolera & ETEC, lathund s. 36]
+Hur tillreds Vaxchora?	Blandas i buteljerat vatten med natriumbikarbonat, drick inom 15 minuter — Barn <6 år: häll ut hälften av bruslösningen och tillför sedan vaccinet (hela dosen vaccin!). [Tyfoid, kolera & ETEC, lathund s. 36]
+Vilka kontraindikationer gäller Vaxchora?	Nedsatt immunförsvar, graviditet och amning [Tyfoid, kolera & ETEC, lathund s. 36]
+Kan Vaxchora boostras med Dukoral?	Nej, Kan EJ boostras med Dukoral [Tyfoid, kolera & ETEC, lathund s. 36]
+Hur lång tid ska finnas mellan Vivotif och Vaxchora?	Minst 2 timmar; praktiskt att föreslå separata dagar [Tyfoid, kolera & ETEC, lathund s. 36]
+När ger Vaxchora skydd och hur länge?	Skydd efter 7 dagar; ca 90 % efter 14 dagar och ca 80 % efter 3 månader; ca 2 år [Tyfoid, kolera & ETEC, lathund s. 36]
+FALL: Man tar Kåvepenin, sista tabletten idag. Avresa till Pakistan om 9 dagar; vill ha Vivotif.	Vivotif tidigast 3 dagar efter avslutad antibiotika → start dag 3, doser dag 3/5/7 → klart bara 2 dagar före avresa (ska vara klart ≥1 v före, vid tidsbrist/hög risk 5 dagar). → Välj Typhim Vi IM idag (ingen antibiotikainteraktion, skydd efter ~2 v). Vaxchora går inte heller (antibiotika ska avslutas 14 dagar före).
+FALL: Kund tog Vaxchora igår. Imorgon börjar hon doxycyklin som malariaprofylax.	Antibiotika ska undvikas 10 dagar efter Vaxchora → doxycyklin nu kan slå ut vaccinet. Byt malariaprofylax (bakjour/FASS) eller acceptera att kolera-skyddet är osäkert och erbjud Dukoral i stället. Vaxchora kan EJ boostras med Dukoral.
+FALL: Kund ska ta Lariam (start 1 v före avresa) och Vivotif. Avresa om 14 dagar.	Lariam tidigast 3 dagar efter sista Vivotif-kapseln. Vivotif dag 0/2/4 (idag) → Lariam från dag 7 = 7 dagar före avresa. Går ihop. (Gäller inte längre Malarone/Malastad.)
+FALL: Kund tog Vivotif dag 0 och dag 2, glömde sedan bort det i 4 veckor. Fortsätta?	Nej – maxavstånd mellan Vivotif-doserna är 3 veckor; har det gått längre börjar man om från början (slemhinnevaccin – undantag från 'en dos är en dos').
+FALL: Kund vill ta Vivotif och Vaxchora samma dag.	Minst 2 timmar emellan; praktiskt att föreslå olika dagar. Dukoral och Vivotif tas helst olika dagar men kan vid tidsbrist tas samma dag.
+FALL: 4-åring och 7-åring ska till Indien. Vilket tyfoidvaccin till var och en?	4-åringen: Typhim Vi (från 2 år) – Vivotif först från 5 år. 7-åringen: Vivotif eller Typhim Vi. Typhim Vi max 4 doser (hyporespons), skydd 3 år.
+FALL: Kund med laktosintolerans vill ha Vivotif.	Vivotif ges inte vid galaktosintolerans, laktasbrist, glukos-galaktosmalabsorption, fruktosintolerans eller sukras-isomaltasbrist (eller immunsuppression, <5 år) → Typhim Vi.
+FALL: Kund har haft Vivotif liggande i rumstemperatur i 2 dygn. Fortsätta ta det?	Nej – Vivotif är levande, förvaras i kylskåp och tål max 24 timmar utanför. Ny förpackning/annat alternativ (Typhim Vi). Jämför Dukoral: tål 2 v i rumstemperatur, Vaxchora max 12 h.
+FALL: Kund fick Vaxchora för 2,5 år sedan och vill boostra med Dukoral.	Vaxchora kan EJ boostras med Dukoral. Ny Vaxchora-dos (booster efter 2 år) eller starta Dukoral-grundschema (2 doser 0/7).
+FALL: Kund tror att tyfoidvaccinet skyddar mot 'all salmonella' och tänker äta gatumat fritt.	Typhim Vi skyddar inte mot paratyphi A/B eller icke-tyfoid salmonella (Vivotif ger viss korsimmunitet mot paratyfoid). Skyddet är inte 100 % → mat- och vattenhygien ändå.

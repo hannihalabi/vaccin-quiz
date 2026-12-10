@@ -1,0 +1,22 @@
+Vilket är VaccinDirekts standardvaccin mot influensa?	Vaxigrip (trevalent, inaktiverat) [Influensa, lathund s. 22]
+Från vilken ålder kan Vaxigrip ges?	≥ 6 månader — Barn <9 år som ej tidigare vaccinerats: 2 doser 0/4 v. [Influensa, lathund s. 22]
+Hur många doser vaxigrip får barn <9 år som inte tidigare vaccinerats?	2 doser, 0/4 veckor [Influensa, lathund s. 22]
+Hur länge varar influensaskyddet vanligtvis?	6–12 månader — Immunsupprimerade/äldre möjligtvis kortare, 3 månader. [Influensa, lathund s. 22]
+Hur ges Fluenz?	Intranasalt (levande vaccin) — Barn 2–17 år. [Influensa, lathund s. 23]
+Vilken åldersgrupp gäller för Fluenz?	Barn ≥ 2 till 17 år [Influensa, lathund s. 23]
+Vilka kontraindikationer gäller Fluenz?	Svår äggallergi, nedsatt immunförsvar, svår astma [Influensa, lathund s. 23]
+Hur länge bör barn som fått Fluenz undvika kontakt med kraftigt immunsupprimerade?	En vecka efter vaccinationen [Influensa, lathund s. 23]
+Vad gäller salicylater efter Fluenz?	Ej till barn och ungdomar under 4 veckor efter, pga Reyes syndrom [Influensa, lathund s. 23]
+Vad är Efluelda?	Högdos trevalent inaktiverat influensavaccin för 50+ — Innehåller fyra gånger mer antigen än standarddosvaccin. [Influensa, lathund s. 23]
+Vem bör VD i första hand rekommendera Efluelda?	50+ [Influensa, lathund s. 22]
+Vilka erbjuds högdos/adjuvanterat influensavaccin kostnadsfritt av regionerna?	Enbart SÄBO, hemsjukvård och ASIH [Influensa, lathund s. 22]
+Kan Efluelda ges tidsoberoende till andra vacciner?	Ja, inklusive Covid-19-vacciner [Influensa, lathund s. 23]
+Hur många stammar ingår i trevalent influensavaccin som erbjuds från 2025?	3 stammar (trevalent) — 2024 rekommenderar WHO att gå tillbaka till trevalent eftersom B/Yamagata-linjen ej påvisats sedan 2020. [Influensa, lathund s. 23]
+Vilka resor ger resemedicinsk indikation för influensavaccin?	Hajj, Umrah, internationella sammankomster, resa till södra halvklotet under influensasäsong (mars–september) [Influensa, lathund s. 22]
+Vilken vaccinationsgrupp rekommenderas starkt influensavaccin för att uppnå H1N1-skydd?	Gravida — Gravida rekommenderas efter graviditetsvecka 12. [Influensa, lathund s. 22]
+Vilka regioner har VaccinDirekt avtal med för kostnadsfri influensavaccination?	Stockholm, Uppsala och Västmanland [Influensa, lathund s. 22]
+Vilka är vanliga reaktioner efter influensavaccin?	Feber, ont i kroppen, huvudvärk [Influensa, lathund s. 22]
+FALL: 6-åring vars lillasyster får cytostatika för leukemi. Föräldrarna vill ha Fluenz (nässpray) till 6-åringen.	Fluenz är levande → vaccinerade barn bör undvika kraftigt immunsupprimerade i 1 vecka – omöjligt i samma hushåll → välj Vaxigrip IM i stället (barn <9 år som aldrig vaccinerats: 2 doser 0/4 v).
+FALL: Barn 4 år med svår astma, aldrig influensavaccinerat.	Fluenz kontraindicerat vid svår astma → Vaxigrip IM. <9 år och aldrig vaccinerat → 2 doser med 4 v mellanrum.
+FALL: Familj ska till Australien i juli. Influensavaccin?	Ja – resa till södra halvklotet under deras influensasäsong (mars–september) är en resemedicinsk indikation. Skydd 6–12 mån (kortare hos äldre/immunsupprimerade).
+FALL: 18-åring vill ha Fluenz.	Fluenz är godkänt 2–17 år → ge Vaxigrip i stället.

@@ -1,0 +1,22 @@
+Från vilken ålder kan hepatit A-vaccin ges?	Från 1 år (undantag från 6 mån) [Hepatit A & B, lathund s. 31]
+Vilket schema har hepatit A-vaccin?	0/6–12 månader — Skydd ca 40 år. [Hepatit A & B, lathund s. 31]
+Hur nära avresa kan hepatit A ges?	Bör ges 2 v före avresa men kan ges så sent som avresedagen (inkubationstid ca 4 v) [Hepatit A & B, lathund s. 31]
+Vilka vaccin för hepatit A vuxen/barn finns?	Vaqta ≥18 år / Havrix ≥16 år; barn Vaqta 6 mån–17, Havrix 6 mån–15 [Hepatit A & B, lathund s. 31]
+Hur räknas hepatit A 6–11 mån?	Extrados – barnet behöver börja om efter 12 månaders ålder [Hepatit A & B, lathund s. 31]
+Hur ges hepatit B-vaccin och från vilken ålder?	Primärt IM; SC med sämre immunsvar; från 0 år [Hepatit A & B, lathund s. 32]
+Hur många doser ger livslångt skydd för hepatit B?	3 doser (0/1/6–12 mån) [Hepatit A & B, lathund s. 32]
+Hur ofta kontrolleras serumtiter efter avslutad grundimmunisering vid behov?	1–2 månader efter [Hepatit A & B, lathund s. 32]
+Vilket snabbschema gäller för Engerix/Twinrix vid hög risk och kort tid?	Dag 0, 7, 21 och dos 4 alltid efter 12 månader; minst två doser innan avresa — Engerix/Twinrix har högre antigeninnehåll (20 µg). [Hepatit A & B, lathund s. 32]
+Vad gäller för PEP hepatit B?	Kunden hänvisas alltid till infektionsmottagning; Engerix (20 µg) [Hepatit A & B, lathund s. 32]
+Vilket är minsta intervall mellan dos 1 och 2 av Twinrix vuxen?	Minst 3 veckor — Från 16 år; schema 0/1/6–12 mån. [Hepatit A & B, lathund s. 33]
+Vad är fördelen med Twinrix hos äldre (40–80 år) jämfört med enbart hepatit B-vaccin?	Ca 92 % uppnår skyddande nivåer jämfört med ca 80 % [Hepatit A & B, lathund s. 33]
+Vad är Ambirix?	Hep A+B vaccin 1–15 år, schema 0/6 mån, ej tillhandahållet på VD, ekvivalent till Twinrix vuxen — Ges under förutsättning att man avser ge båda doserna. [Hepatit A & B, lathund s. 33]
+Vilket vaccin ges som Twinrix till barn 1–15 år?	Twinrix paediatric (0/1/6–12 mån) [Hepatit A & B, lathund s. 33]
+Vilket Hep B-vaccin kan skrivas på recept för non-responders (hög antigen och adjuvans)?	Fendrix [Hepatit A & B, lathund s. 32]
+FALL: Kund flyger till Egypten imorgon och har aldrig fått hep A. Lönt?	Ja – hep A bör ges 2 v före men kan ges så sent som avresedagen (inkubationstid ~4 v). LURING: ge Havrix/Vaqta (full hep A-dos), inte en enstaka Twinrix – Twinrix innehåller bara halva hep A-antigenmängden.
+FALL: Sjuksköterska ska arbeta på klinik i Uganda om 4 veckor, aldrig hep B-vaccinerad.	Snabbschema Engerix (eller Twinrix): dag 0, 7, 21 + dos 4 alltid efter 12 mån; minst 2 doser före avresa. Titerkontroll 1–2 mån efter avslutad grundimmunisering (vårdpersonal). Non-responder → Fendrix på recept.
+FALL: Kund fick hep B dos 1 och 2 år 2014. Ska hon börja om?	Nej – 'en dos är en dos' (immunfrisk) → ge dos 3. Intervallet räknas från första dosen.
+FALL: Kund vill ha Twinrix dos 2 bara 10 dagar efter dos 1 (vanligt schema 0/1/6).	Minsta intervall dos 1–2 för Twinrix vuxen är 3 veckor. Behövs snabbt skydd: använd snabbschemat 0/7/21 + 12 mån i stället.
+FALL: 9 månaders bebis ska till Marocko – hep A?	Kan ges från 6 mån i undantag men räknas som EXTRADOS → grundvaccinering startas om med dos 1 efter 12 mån.
+FALL: Kund fick hep B igår och vill lämna blod imorgon.	Blodgivning efter hep B-vaccin: vänta 2 veckor (övriga inaktiverade 24 h, levande 4 v).
+FALL: Kund stack sig på en kanyl i parken och frågar om hep B-vaccin hos er.	PEP hep B (och HIV) görs inte på vaccinationsmottagningen → hänvisa till infektionsmottagning (kostnadsfritt enligt smittskyddslagen). Enbart stelkramps- och vattkopps-PEP görs på mottagningen.

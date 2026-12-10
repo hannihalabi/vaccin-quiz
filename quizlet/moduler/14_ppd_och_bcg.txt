@@ -1,0 +1,25 @@
+Hur ges PPD?	Intradermalt (ID), på mellersta tredjedelen av underarmens översida [PPD & BCG, lathund s. 20]
+När avläses PPD?	Efter 72 ± 2 timmar — Avläses av erfaren personal. [PPD & BCG, lathund s. 20]
+Vilken dag ska man INTE sätta PPD?	Torsdagar — Pga avläsningen 72 timmar senare. [PPD & BCG, lathund s. 20]
+Vilken PPD-dos dokumenteras i gul bok?	PPD 2TU 0,1 ml [PPD & BCG, lathund s. 20]
+Vad mäts vid PPD-avläsning?	Endast indurationens tvärdiameter (i förhållande till armen) [PPD & BCG, lathund s. 20]
+Vilken ålder rekommenderas PPD/IGRA?	På barn under 2 år PPD; friska vuxna och barn över 2 år IGRA eller PPD [PPD & BCG, lathund s. 20]
+Får PPD sättas rutinmässigt på barn yngre än 1,5 år som ej exponerats för smitta?	Nej [PPD & BCG, lathund s. 20]
+PPD bör inte testas upprepat oftare än…	var 3:e år (risk för falskt positivt resultat) [PPD & BCG, lathund s. 20]
+BCG-vaccinerad person med PPD ≥10 mm – vad görs?	Läkarbedömning; till VC (med intyg) — Immunsupp. och PPD ≥6 mm: läkarbedömning. Ovaccinerade barn (<18 år) och PPD ≥6 mm: till VC. [PPD & BCG, lathund s. 20]
+Vilka tillstånd kan ge falskt negativt PPD?	Spädbarn, åldringar, undernäring, sarcoidos, Hodgkins sjd, HIV, körtelfeber, MMR [PPD & BCG, lathund s. 20]
+Vad kan ge falskt positiv PPD?	Fel PPD-teknik (sc inj) och upprepade PPD [PPD & BCG, lathund s. 20]
+Vad är IGRA?	Laboratorietest på helblod som påvisar immunsvar mot TB — IGRA reagerar inte på tidigare BCG-vaccination. [PPD & BCG, lathund s. 20]
+Hur ges BCG och vilken dos?	ID; 0,05 ml <12 mån, 0,1 ml ≥12 mån [PPD & BCG, lathund s. 21]
+Vem får BCG?	Barn med ökad risk för smitta; hos oss 7–17 år (under 7 hänvisas till BVC) — Kräver läkarordination. [PPD & BCG, lathund s. 21]
+Vilka ska INTE få BCG?	Vuxna, med positivt tuberkulintest/IGRA, med immunbrist; aldrig revaccination [PPD & BCG, lathund s. 21]
+Hur länge håller blandat BCG?	4 timmar [PPD & BCG, lathund s. 21]
+Hur lång tid tar det innan BCG ger skydd?	Minst 6 veckor — Är avståndet kortare än 6 v innan avresa återhålls med sättning pga risk för sekundära infektioner. [PPD & BCG, lathund s. 21]
+Hur länge ska man inte ge ytterligare vaccin i den arm som använts för BCG?	3 månader/tills hudlesionen har läkt [PPD & BCG, lathund s. 21]
+Hur länge bör man vänta med andra levande vacciner efter BCG?	Minst 4 veckor [PPD & BCG, lathund s. 21]
+Vilka biverkningar kan ses efter BCG?	Abscess och adenit (osteomyelit, disseminerad sjukdom ovanligt) [PPD & BCG, lathund s. 21]
+Vad skyddar BCG framför allt mot?	Svårartade former hos små barn, t.ex. miliartuberkulos och tuberkulös meningit [PPD & BCG, lathund s. 21]
+FALL: Kund vill ha PPD (inför arbete i vården), MMR och Stamaril idag (måndag).	MMR ges först efter avläsning av PPD (mässlingvaccin kan ge falskt negativ PPD). Plan: PPD måndag, avläs torsdag (72±2 h), MMR + Stamaril samma dag vid avläsningen (MMR+YF samma dag ok). Har MMR redan getts: vänta 4 v före PPD. Sätt aldrig PPD på torsdagar.
+FALL: Kund fick BCG i vänster arm för 6 v sedan och behöver nu MMR och hep B.	BCG-armen: inga andra vaccin på 3 mån/tills hudlesionen läkt → använd höger arm. Andra levande vacciner ≥4 v efter BCG → MMR ok nu (6 v). Hep B (inaktiverat) ok.
+FALL: Kund kommer med ett 'gammalt' PPD-svar: 12 mm, BCG-vaccinerad som barn.	BCG-vaccinerad med PPD ≥10 mm → läkarbedömning; remiss/intyg till vårdcentral. (Immunsupprimerade ≥6 mm och ovaccinerade barn <18 år ≥6 mm också vidare.) IGRA påverkas inte av BCG.
+FALL: 25-åring ska arbeta på TB-klinik i Sydafrika och vill ha BCG.	Vuxna får inte BCG hos oss (inte heller vid positiv PPD/IGRA, immunbrist eller som revaccination). Gör PPD/IGRA före och efter vistelsen i stället.

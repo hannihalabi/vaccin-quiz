@@ -1,0 +1,19 @@
+Hur dödlig är rabies?	Sjukdomen medför 100 % dödlighet [Rabies, lathund s. 37]
+Hur ges rabiesvaccin (Verorab, Rabipur)?	IM, alternativt ID; behöver blandas [Rabies, lathund s. 37]
+Vilket PrEP-schema gäller för rabies?	Dag 0, 7 IM (ID 2× dag 0, 7) — Immunnedsatt/50+: 3 doser 0, 7, 21–28. [Rabies, lathund s. 37]
+Hur ges rabies ID?	0,1 ml i vänster och höger överarm, dag 0 och 7; sätts intradermalt av van vaccinatör [Rabies, lathund s. 37]
+Hur ofta bör titer kontrolleras hos riskgrupper efter PrEP?	Vart 5:e år — Booster enbart vid låg titer (< 0,5 IU/ml). [Rabies, lathund s. 37]
+Vid PEP för tidigare PrEP-vaccinerad – behövs RIG?	Inget RIG behövs; PEP dag 0, 3 [Rabies, lathund s. 37]
+Vid PEP: inom hur lång tid ges RIG enligt lathunden?	Enbart inom 7 dagar efter första PEP-dosen [Rabies, lathund s. 37]
+Vad gäller för maxavstånd för PEP?	Det finns inget maxavstånd – PEP kan göras även månader efter exposition [Rabies, lathund s. 37]
+Vem ska ge rabies PEP?	Hänvisa alltid till akut- eller infektionsmottagning [Rabies, lathund s. 37]
+Vilket PEP-schema gäller utan PrEP (IM 2-1-1)?	Dag 0, 7, 21 — Utan PrEP: ID x2 (dag 0, 3, 7); IM (0/3/7/14–28); IM 2-1-1 (dag 0, 7, 21). [Rabies, lathund s. 37]
+Vad ska göras vid beredning av Verorab (fast nål på spädningssprutan)?	Överför vätskan, kassera sprutan, dra upp med ny spruta + grön nål, byt till ny IM-nål [Rabies, lathund s. 37]
+Vad innehåller Rabipur i spårmängder som ger äggallergiinformation?	Ägg – kan ges på mottagning oavsett äggallergins svårighetsgrad [Rabies, lathund s. 37]
+Vilka räknas till rabiesindikation?	Arbete/kontakt med djur, grottvistelse, barn som inte kan rapportera bett, dålig tillgång till sjukvård [Rabies, lathund s. 37]
+Var görs rabies-titeranalys och kostnad?	Enbart FHM:s lab, ca 3000 SEK [Rabies, lathund s. 37]
+FALL: Ovaccinerad kvinna blev biten av apa på Bali, fick 1 dos rabiesvaccin där (dag 0) men inget immunglobulin. Nu hemma dag 5.	Hänvisa till infektions-/akutmottagning (PEP görs inte på VD). Fortsätt vaccinationsschemat. RIG kan fortfarande ges – inom 7 dagar efter första PEP-dosen. Sårvård. 100 % dödlighet vid sjukdom → ingen tvekan.
+FALL: Man som fick rabies-PrEP (2 doser) 2019 blev biten av hund i Thailand igår.	PEP behövs trots PrEP: dag 0 och 3, INGET immunglobulin behövs. Hänvisa till infektions-/akutmottagning.
+FALL: Kund blev biten av en gatuhund i Indien för 3 månader sedan, sökte inte vård. Nu orolig. För sent?	Det finns inget maxavstånd – PEP kan göras även månader efter exposition (inkubationstiden kan vara lång). Hänvisa akut till infektionsmottagning.
+FALL: Veterinärstudent vill kontrollera sitt rabiesskydd efter PrEP för 6 år sedan.	Riskgrupper: titerkontroll vart 5:e år (FHM:s lab, ca 3000 kr). Booster bara vid titer <0,5 IU/ml.
+FALL: Sjuksköterskan ringer: 'Jag drog upp och gav Verorab med den fasta nålen på spädningssprutan.' Problem?	Rätt rutin: överför spädningsvätskan, kassera sprutan, dra upp med ny spruta + grön nål, byt till ny IM-nål. Den fasta nålen är inte avsedd för injektion → risk att dosen inte hamnat IM. Bedöm (bakjour) om dosen ska räknas eller upprepas; dokumentera avvikelsen.

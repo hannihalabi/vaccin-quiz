@@ -1,0 +1,26 @@
+Hur ges Qdenga och vilket schema?	SC, 0/3 månader; levande, behöver blandas — Ålder 4–60 år. [Dengue, chikungunya & mpox, lathund s. 38]
+Mot vilka dengue-serotyper ger Qdenga gott skydd?	DEN-1 och DEN-2 (skydd mot DEN-3 och DEN-4 ej visat) [Dengue, chikungunya & mpox, lathund s. 3]
+Vilken ålder rekommenderar WHO Qdenga från?	6 år (enbart undantag från 4 år) [Dengue, chikungunya & mpox, lathund s. 38]
+Vilka kontraindikationer gäller Qdenga?	Nedsatt immunförsvar, HIV/AIDS, graviditet och amning, överkänslighet [Dengue, chikungunya & mpox, lathund s. 38]
+Vad gäller för kund >60 år vid Qdenga?	Individuell bedömning i samråd med bakjour och kund — Data om säkerhet saknas och sällsynta biverkningar kan inte uteslutas. [Dengue, chikungunya & mpox, lathund s. 38]
+Hur lång tid efter Qdenga förväntas immunitet?	2 veckor — Två doser ska eftersträvas innan resan. [Dengue, chikungunya & mpox, lathund s. 38]
+Dengue: kategori A, ”har haft dengue”, vad gäller?	Vaccination rekommenderas — B: har inte haft dengue → överväg efter samlad riskbedömning; C: kundens eget val. [Dengue, chikungunya & mpox, lathund s. 3]
+Vad är ”grundrisk” för dengue?	Sammanlagd vistelse på 1 månad eller mer i myggexponerat område [Dengue, chikungunya & mpox, lathund s. 3]
+Vilka faktorer sänker risken för dengue?	Öar och stränder med låg myggexponering [Dengue, chikungunya & mpox, lathund s. 3]
+Vilka vanliga biverkningar ses efter Qdenga?	Lokala reaktioner, feber/trötthet och denguelikt utslag upp till 14 dagar efter [Dengue, chikungunya & mpox, lathund s. 3]
+Vad gäller för dengue efter genomgången infektion?	Ersätter inte vaccination; dos 1 tidigast 6 månader efter tillfrisknandet; dos 2 efter 3 månader [Dengue, chikungunya & mpox, lathund s. 3]
+Vimkunya: vad är det och hur ges det?	Avdödat rekombinant VLP-proteinvaccin, 1 dos IM, ≥12 år; skakas kraftigt [Dengue, chikungunya & mpox, lathund s. 41]
+Vilket chikungunyavaccin är första handsval?	Vimkunya — Ixchiq bör undvikas till ≥65 år. [Dengue, chikungunya & mpox, lathund s. 41]
+Vilka kontraindikationer gäller Ixchiq?	Immunnedsatta, ≥60 år, hypertension/kardiovaskulär sjukdom, diabetes, kronisk njursjukdom — Ges alltid ensamt. [Dengue, chikungunya & mpox, lathund s. 41]
+Vad gäller för chikungunya och graviditet?	Vid slutet av graviditeten bör gravida avrådas från resa till områden med utbrott — Vertikal överföring ger potentiellt dödlig sjukdom hos nyfödda. [Dengue, chikungunya & mpox, lathund s. 41]
+När övervägs chikungunyavaccination för resenärer ≥12 år med längre resor?	Sammanlagd reslängd >3–6 månader till område med påvisad smittspridning senaste åren [Dengue, chikungunya & mpox, lathund s. 41]
+Vad gäller för Jynneos/Imvanex?	Smittkoppsvaccin (levande) med korsreaktion mot mpox, 2 doser med 4 veckors mellanrum; erbjuds INTE på VaccinDirekt — Hänvisa till 1177 eller smittskydd. [Dengue, chikungunya & mpox, lathund s. 42]
+Hur ges mpox-vaccin vid preexpositionsprofylax respektive postexpositionsprofylax?	PrEP: ID 0,1 ml (≥18 år); PEP: SC 0,5 ml — SC också för 12–17 år, atopisk dermatit, keloidbildning, immunbrist. [Dengue, chikungunya & mpox, lathund s. 42]
+Inom hur lång tid ska mpox-PEP ges?	Inom 4 dagar, i undantag upp till 14 dagar efter exposition [Dengue, chikungunya & mpox, lathund s. 42]
+FALL: Kund vill ha Qdenga och MMR samma dag inför resa till Vietnam.	Nej – MMR och Qdenga: minst 4 veckors mellanrum. Qdenga och Stamaril kan ges samma dag men helst med 4 v mellanrum.
+FALL: Kund 66 år vill ha Vimkunya (chikungunya) och hep A samma dag, avresa om 10 dagar.	Vimkunya är nytt → ges alltid ensamt, 7 dagar till andra vacciner. Ge hep A idag och Vimkunya om 7 dagar (eller tvärtom). Ixchiq hade varit kontraindicerat (≥60 år) – Vimkunya är förstahandsval.
+FALL: Kund fick Imvanex (mpox) för 10 dagar sedan och vill nu ha Stamaril och TBE.	Imvanex: 4 v till levande vacciner, 14 dagar till avdödade. → Stamaril tidigast om 18 dagar, TBE om 4 dagar. (Mpox-vaccin ges inte på VaccinDirekt – hänvisa till 1177/smittskydd.)
+FALL: Kund (aldrig haft dengue) ska till Brasilien i 2 månader, avresa om 3 veckor. Vill ha Qdenga.	Kategori B (ej haft dengue, grundrisk ≥1 mån myggexponering) → överväg efter samlad riskbedömning. Schema 0/3 mån → bara dos 1 hinns före resan; immunitet ~2 v efter dos. Skydd mot DEN-3/4 ej visat → myggskydd ändå.
+FALL: Kund 63 år vill ha Qdenga.	Godkänt 4–60 år. >60 år: individuell bedömning i samråd med bakjour och kund (säkerhetsdata saknas).
+FALL: Kund 66 år ska till område med chikungunyautbrott och vill ha Ixchiq.	Ixchiq (levande) är kontraindicerat ≥60 år (och vid immunsuppression, hypertoni/hjärt-kärlsjukdom, diabetes, njursjukdom). Vimkunya är förstahandsval: 1 dos IM, ≥12 år, ges ensamt (7 dagar till andra vacciner).
+FALL: Gravid i v 34 ska till Réunion där det pågår chikungunyautbrott.	Avråd resan – vertikal överföring i slutet av graviditeten ger potentiellt dödlig sjukdom hos den nyfödda. Vaccination under graviditet endast vid reell risk och alltid bakjourärende.

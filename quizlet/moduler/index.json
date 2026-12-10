@@ -1,0 +1,254 @@
+[
+ {
+  "steg": "Steg 1 – Grunderna",
+  "nr": "01",
+  "key": "grund",
+  "namn": "Grundprinciper & samvaccination",
+  "topics": [
+   "allm",
+   "sam"
+  ],
+  "file": "moduler/01_grundprinciper_och_samvaccination.txt",
+  "fakta": 41,
+  "fall": 6
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "02",
+  "key": "hep",
+  "namn": "Hepatit A & B",
+  "topics": [
+   "hep"
+  ],
+  "file": "moduler/02_hepatit_a_och_b.txt",
+  "fakta": 15,
+  "fall": 7
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "03",
+  "key": "tyf",
+  "namn": "Tyfoid, kolera & ETEC",
+  "topics": [
+   "tyf"
+  ],
+  "file": "moduler/03_tyfoid_kolera_och_etec.txt",
+  "fakta": 24,
+  "fall": 10
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "04",
+  "key": "gul",
+  "namn": "Gula febern & japansk encefalit",
+  "topics": [
+   "gul"
+  ],
+  "file": "moduler/04_gula_febern_och_japansk_encefalit.txt",
+  "fakta": 14,
+  "fall": 3
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "05",
+  "key": "rab",
+  "namn": "Rabies",
+  "topics": [
+   "rab"
+  ],
+  "file": "moduler/05_rabies.txt",
+  "fakta": 14,
+  "fall": 5
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "06",
+  "key": "men",
+  "namn": "Meningokocker",
+  "topics": [
+   "men"
+  ],
+  "file": "moduler/06_meningokocker.txt",
+  "fakta": 14,
+  "fall": 4
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "07",
+  "key": "den",
+  "namn": "Dengue, chikungunya & mpox",
+  "topics": [
+   "den"
+  ],
+  "file": "moduler/07_dengue_chikungunya_och_mpox.txt",
+  "fakta": 19,
+  "fall": 7
+ },
+ {
+  "steg": "Steg 2 – Resevaccin",
+  "nr": "08",
+  "key": "rad",
+  "namn": "Reserådgivning & rekommendationsgrad",
+  "topics": [
+   "rad"
+  ],
+  "file": "moduler/08_reseradgivning_och_rekommendationsgrad.txt",
+  "fakta": 13,
+  "fall": 1
+ },
+ {
+  "steg": "Steg 3 – Svenska program",
+  "nr": "09",
+  "key": "tbe",
+  "namn": "TBE",
+  "topics": [
+   "tbe"
+  ],
+  "file": "moduler/09_tbe.txt",
+  "fakta": 16,
+  "fall": 6
+ },
+ {
+  "steg": "Steg 3 – Svenska program",
+  "nr": "10",
+  "key": "barn",
+  "namn": "Barnvaccinationsprogrammet",
+  "topics": [
+   "barn"
+  ],
+  "file": "moduler/10_barnvaccinationsprogrammet.txt",
+  "fakta": 23,
+  "fall": 4
+ },
+ {
+  "steg": "Steg 3 – Svenska program",
+  "nr": "11",
+  "key": "dtp",
+  "namn": "Difteri, stelkramp, kikhosta & polio",
+  "topics": [
+   "dtp"
+  ],
+  "file": "moduler/11_difteri_stelkramp_kikhosta_och_polio.txt",
+  "fakta": 14,
+  "fall": 2
+ },
+ {
+  "steg": "Steg 3 – Svenska program",
+  "nr": "12",
+  "key": "mpr",
+  "namn": "MPR & vattkoppor",
+  "topics": [
+   "mpr"
+  ],
+  "file": "moduler/12_mpr_och_vattkoppor.txt",
+  "fakta": 22,
+  "fall": 3
+ },
+ {
+  "steg": "Steg 3 – Svenska program",
+  "nr": "13",
+  "key": "hpv",
+  "namn": "HPV",
+  "topics": [
+   "hpv"
+  ],
+  "file": "moduler/13_hpv.txt",
+  "fakta": 8,
+  "fall": 3
+ },
+ {
+  "steg": "Steg 3 – Svenska program",
+  "nr": "14",
+  "key": "tb",
+  "namn": "PPD & BCG",
+  "topics": [
+   "tb"
+  ],
+  "file": "moduler/14_ppd_och_bcg.txt",
+  "fakta": 21,
+  "fall": 4
+ },
+ {
+  "steg": "Steg 4 – Vuxna & riskgrupper",
+  "nr": "15",
+  "key": "inf",
+  "namn": "Influensa",
+  "topics": [
+   "inf"
+  ],
+  "file": "moduler/15_influensa.txt",
+  "fakta": 18,
+  "fall": 4
+ },
+ {
+  "steg": "Steg 4 – Vuxna & riskgrupper",
+  "nr": "16",
+  "key": "pne",
+  "namn": "Pneumokocker",
+  "topics": [
+   "pne"
+  ],
+  "file": "moduler/16_pneumokocker.txt",
+  "fakta": 13,
+  "fall": 2
+ },
+ {
+  "steg": "Steg 4 – Vuxna & riskgrupper",
+  "nr": "17",
+  "key": "bal",
+  "namn": "Bältros",
+  "topics": [
+   "bal"
+  ],
+  "file": "moduler/17_baltros.txt",
+  "fakta": 12,
+  "fall": 5
+ },
+ {
+  "steg": "Steg 4 – Vuxna & riskgrupper",
+  "nr": "18",
+  "key": "cov",
+  "namn": "Covid-19 & RSV",
+  "topics": [
+   "cov"
+  ],
+  "file": "moduler/18_covid_19_och_rsv.txt",
+  "fakta": 17,
+  "fall": 3
+ },
+ {
+  "steg": "Steg 5 – Särskilda patienter",
+  "nr": "19",
+  "key": "grav",
+  "namn": "Graviditet & amning",
+  "topics": [
+   "grav"
+  ],
+  "file": "moduler/19_graviditet_och_amning.txt",
+  "fakta": 13,
+  "fall": 13
+ },
+ {
+  "steg": "Steg 5 – Särskilda patienter",
+  "nr": "20",
+  "key": "sar",
+  "namn": "Immunsuppression, blödning & allergi",
+  "topics": [
+   "sar",
+   "all"
+  ],
+  "file": "moduler/20_immunsuppression_blodning_och_allergi.txt",
+  "fakta": 38,
+  "fall": 17
+ },
+ {
+  "steg": "Steg 6 – Slutprov",
+  "nr": "21",
+  "key": "fam",
+  "namn": "Blandade familjefall",
+  "topics": [],
+  "file": "moduler/21_blandade_familjefall.txt",
+  "fakta": 0,
+  "fall": 9
+ }
+]

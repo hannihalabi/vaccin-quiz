@@ -1,0 +1,18 @@
+Vilka serogrupper täcker Nimenrix?	ACW135Y [Meningokocker, lathund s. 30]
+Från vilken ålder kan Nimenrix ges och hur?	≥6 veckor, IM (ej SC), behöver blandas — Menveo ≥2 år; godkänt av FDA ≥2 mån. [Meningokocker, lathund s. 30]
+Vilken nål används för Menveo?	Grön uppdragningsnål [Meningokocker, lathund s. 30]
+Vad gäller för ACWY-vacciner och administration?	Ska inte under några omständigheter administreras subkutant [Meningokocker, lathund s. 30]
+Hur länge håller intyg för konjugerat meningokockvaccin vid Hajj/Umrah?	5 år [Meningokocker, lathund s. 30]
+Vilket meningokockvaccin används vid krav från USA?	Menveo [Meningokocker, lathund s. 30]
+Vilket skydd ger Menveo efter 1 dos?	5 års skydd (från 2 år ålder) — Nimenrix från 1 år: 1 dos, skydd 10 år. [Meningokocker, lathund s. 30]
+Vilket vaccin rekommenderas alltid vid resor till Sahel och Centralasien?	Båda vaccintyperna (ACWY och B) – MenB finns ej i Sahelregionen — Rekommendera alltid båda vaccintyper förutom för resor till Sahelregion och Centralasien där inte finns meningokock B. [Meningokocker, lathund s. 30]
+Vilka serogrupper täcker Bexsero?	Meningokock B [Meningokocker, lathund s. 31]
+Vad är känt om Bexseros korsskydd mot gonorré?	Cirka 30–40 % minskad risk – partiellt, ej fullständigt [Meningokocker, lathund s. 31]
+Vilket Bexsero-schema gäller för barn från 2 års ålder?	2 doser med 1 månads mellanrum [Meningokocker, lathund s. 31]
+Vilket Bexsero-schema gäller för barn 2–5 månader?	2 doser med 2 månaders mellanrum; booster vid 12–15 mån [Meningokocker, lathund s. 31]
+Vilket schema har Nimenrix för barn 6 veckor–6 månader?	0, 2 månader; booster efter 12 mån ålder [Meningokocker, lathund s. 30]
+Vilken grupp är en särskild riskgrupp för meningokockvaccination enligt rutan?	Splenektomerade personer [Meningokocker, lathund s. 30]
+FALL: Man 58 år ska på Hajj om 4 veckor. Fick Nimenrix för 6 år sedan och Boostrix för 2 veckor sedan.	Intyg för konjugerat ACWY gäller 5 år → nytt krävs. LURING: Nimenrix/Menveo bör inte ges EFTER tetanus-/difteritoxid (sämre svar) – samma dag eller 4 v mellanrum. Vänta 2 v (= 4 v efter Boostrix) och ge då, 2 v före avresa. Influensavaccin har också indikation vid Hajj/Umrah.
+FALL: 18-åring ska studera vid college i USA som kräver meningokockvaccin. Vilket?	Menveo (vid krav från USA). ACWY ska aldrig ges SC. Överväg även Bexsero (MenB) – rekommendera alltid båda vaccintyperna utom vid resa till Sahel/Centralasien (där finns inte MenB).
+FALL: Biståndsarbetare åker till Niger (Sahel) i februari. Vilket meningokockvaccin?	Meningitbältet, torrperioden (dec–juni) = epidemier → konjugerat ACWY. Bexsero behövs inte för Sahel/Centralasien (ingen meningokock B där).
+FALL: Spädbarn 3 mån ska få Bexsero. Föräldrarna frågar om febernedsättande.	Bexsero är undantaget: profylaktisk paracetamol minskar feberrisken utan att påverka immunsvaret → ok här (för andra vaccin ges Alvedon inte i förväg). Schema 2–5 mån: 2 doser med 2 mån mellanrum + booster 12–15 mån.

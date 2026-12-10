@@ -1,0 +1,11 @@
+Vilka HPV-typer täcker Gardasil9?	6, 11, 16, 18, 31, 33, 45, 52, 58 [HPV, lathund s. 19]
+Vilket schema har Gardasil9 hos 9–26-åringar?	0, 6 månader [HPV, lathund s. 19]
+Vilket schema gäller för personer >27 år och immunnedsatta?	0, 2 och 6 månader [HPV, lathund s. 19]
+Hur ges Gardasil9?	IM, skall EJ ges SC [HPV, lathund s. 19]
+Vad rekommenderar FHM (sedan dec 2024) om HPV-vaccination?	Alla individer upp till och med 26 års ålder, oavsett kön — Rekommendationen är icke-bindande; varje region beslutar själv. [HPV, lathund s. 19]
+Hos vilka regioner har VaccinDirekt avtal om kostnadsfri HPV-vaccination upp till och med 26 år?	Region Uppsala och Region Stockholm [HPV, lathund s. 19]
+Vad gäller för tidigare Gardasil (4-valent) vaccinerade som önskar skydd mot alla 9 serotyper?	Måste börja om och ta 3 doser Gardasil9 [HPV, lathund s. 19]
+Vilka cancerformer orsakar HPV (enligt lathunden)?	Vagina, vulva, penis, anus, orofarynx/tonsiller samt kondylom [HPV, lathund s. 19]
+FALL: Man 24 år fick Gardasil9 dos 1 för 2 år sedan.	En dos är en dos – fortsätt med dos 2 (9–26 år: 0/6 mån). Ingen omstart.
+FALL: Kvinna 30 år fick 3 doser Gardasil (4-valent) i skolan och vill ha skydd mot alla 9 typer.	Hon måste börja om och få 3 doser Gardasil9 (>27 år och immunnedsatta: 0/2/6 mån).
+FALL: 20-åring med njurtransplantat (immunsupprimerad) vill ha HPV-vaccin.	Immunnedsatta: 3 doser Gardasil9, 0/2/6 mån (oavsett ålder). IM, ej SC. Kostnadsfritt t.o.m. 26 år i regioner med avtal (Stockholm, Uppsala).

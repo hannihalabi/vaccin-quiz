@@ -1,0 +1,22 @@
+Vilka TBE-vacciner finns och vilken ålder gäller för Encepur respektive FSME?	Encepur ≥12 år, Encepur barn 1–11 år; FSME ≥16 år, FSME barn 1–15 år [TBE, lathund s. 29]
+Vilket basschema gäller för TBE-vaccin?	0, 1, 6–12 månader [TBE, lathund s. 29]
+Hur ges TBE-vaccin?	Primärt IM; SC med sämre immunsvar [TBE, lathund s. 29]
+När ges första boosterdos efter grundvaccination för immunfriska under 50 år?	ALLTID efter 3 år; därefter var 10:e år [TBE, lathund s. 29]
+Hur lyder boosterschemat för 50+ eller immunsupprimerade?	Första påfyllnadsdos efter 3 år, därefter var 5:e år — Grundvaccination med 4 doser: 0, 1, 3, 8–12 månader. [TBE, lathund s. 29]
+Vad gäller vid missade doser hos immunfriska under 50 år?	En dos är en dos – man behöver inte börja om [TBE, lathund s. 29]
+Vad gäller för personer 50+ som endast fått en grundvaccinationsdos och det gått mer än 1 år?	Grundvaccinationen påbörjas på nytt [TBE, lathund s. 29]
+Vad är vektor för TBE?	Fästing (Ixodes ricinus och Ixodes persulcatus) [TBE, lathund s. 29]
+Vilket TBE-vaccin innehåller klortetracyklin?	Encepur – vid allergi mot tetracykliner/doxyferm ges FSME [TBE, lathund s. 29]
+Vilket TBE-vaccin väljs för Jehovas vittne?	Encepur (FSME innehåller humant albumin) [TBE, lathund s. 29]
+Kan man växla mellan TBE-vaccinmärken?	Ja, om möjligt dos 1 och 2 av samma märke; växling tillåten [TBE, lathund s. 29]
+Snabbschema för TBE – vilket gäller?	Grundvaccination på 4 doser: dag 0, dag 7, dag 21 och efter 6–12 månader (Encepur, ej barn) — Kan användas till de över 50 år/immunnedsatta (dos 2 på dag 7 gäller som extrados). [TBE, lathund s. 29]
+Vilka regioner har VD avtal med för kostnadsfri TBE-vaccination av barn?	Uppsala, Stockholm, Jönköping [TBE, lathund s. 29]
+Hur ska boosterdoser ges för optimalt skydd?	I god tid innan fästingsäsongen [TBE, lathund s. 29]
+Vad gäller TBE-vaccin och graviditet?	Enbart vid hög risk, bakjourkontakt och journalföring med riskanalys krävs — Amning: kan ges. [TBE, lathund s. 29]
+Vilket intervall är minimum mellan dos 1 och 2 i undantagsfall?	21 dagar [TBE, lathund s. 29]
+FALL: Man 55 år fick 1 dos TBE för 2 år sedan, inga fler. Fortsätta?	≥50 år med bara EN grundvaccinationsdos och >1 år sedan → börja om grundvaccinationen. (Immunfrisk <50 år: 'en dos är en dos' → fortsätt.)
+FALL: Kvinna 35 år fick 1 dos TBE för 4 år sedan.	Immunfrisk <50 år: en dos är en dos – fortsätt med dos 2, därefter dos 3 efter 6–12 mån. Ingen omstart.
+FALL: Kvinna 53 år, grundvaccinerad mot TBE 2016–2017, booster 2020. Hon tror nästa är 2030.	Från 50 år (och vid immunsuppression): booster var 5:e år efter första påfyllnaden → nästa var 2025 → ge nu. Ge boostern i god tid före fästingsäsongen.
+FALL: 45-åring grundvaccinerades mot TBE för 4 år sedan och har inte fått någon booster ('jag trodde det var var 10:e år').	Första boostern ska ALLTID ges efter 3 år → ge nu. Därefter var 10:e år (<50 år, immunfrisk).
+FALL: 13-åring – vilket TBE-vaccin och vilken beredning?	Encepur VUXEN (≥12 år) eller FSME BARN (1–15 år). Luring: samma ålder → olika beredning beroende på märke. Om möjligt samma märke till dos 1 och 2, byte tillåtet.
+FALL: Kund ska vara i skog på Åland om 3 veckor och har aldrig fått TBE.	Snabbschema Encepur (vuxen, ej barn): dag 0, 7, 21 + dos 4 efter 6–12 mån (enligt lathunden). Ges IM; SC ger sämre svar.

@@ -1,0 +1,17 @@
+Vad är Shingrix och hur ges det?	Inaktiverat vaccin mot bältros, ges IM (ej SC), behöver blandas — Använd 2 ml spruta! [Bältros, lathund s. 18]
+Vilket schema har Shingrix?	0, 2 månader [Bältros, lathund s. 18]
+Från vilken ålder ges Shingrix?	≥50 år; från 18 år till riskgrupp [Bältros, lathund s. 18]
+Vilka är indikationer för Shingrix?	50+, 18+ med immunpåverkan, 18+ med kronisk sjukdom (diabetes, njur-/lungsjukdom), vattkoppor under första levnadsåret [Bältros, lathund s. 2]
+Behövs varicella-serologi innan Shingrix?	Nej, INGEN varicella-serologi behövs — De flesta har vuxit upp i kallt klimat har haft vattkoppor. [Bältros, lathund s. 18]
+När kan Shingrix ges efter genomgången bältros?	När bältrosutslagen är utläkta [Bältros, lathund s. 18]
+Hur lång tid ska det gå efter Zostavax eller vattkoppsvaccin innan Shingrix?	Vänta 1 år (i undantag minst 2 månader) [Bältros, lathund s. 18]
+Vad gäller för Shingrix under graviditet och amning?	Undvik Shingrix under graviditet och amning [Bältros, lathund s. 18]
+Vad gör man om man glömt att blanda Shingrix och bara gett adjuvans?	Vänta 4 veckor innan man ger vaccinet [Bältros, lathund s. 18]
+Vad är vanlig reaktion efter Shingrix?	Hög feber, hängighet och ömhet över injektionsstället [Bältros, lathund s. 18]
+Vad gäller för Zostavax?	Levande, erbjuds INTE på VaccinDirekt, fasas ut; ej vid graviditet eller immunsupprimerade [Bältros, lathund s. 18]
+Vad rekommenderar Folkhälsomyndigheten angående bältrosvaccination?	Till vuxna med ökad risk (immunbrist ≥18 år, personer som under året fyller 65); kostnadsfritt erbjuds ej enligt NT-rådet 2025 — Bältrosvaccination ingår inte i det nationella vaccinationsprogrammet. Riskpersoner får själva stå för kostnaden. [Bältros, lathund s. 18]
+FALL: Kvinna 72 år fick Shingrix dos 1 för 9 månader sedan och missade dos 2.	Ingen omstart – ge dos 2 nu (en dos är en dos). Schema normalt 0, 2 mån.
+FALL: Sjuksköterskan ringer: 'Jag gav Shingrix men glömde blanda – kunden fick bara adjuvanset.'	Dosen räknas inte. Vänta 4 veckor och ge sedan korrekt blandat vaccin (2 ml spruta). Avvikelse dokumenteras.
+FALL: Man 62 år fick Zostavax för 8 månader sedan och vill ha Shingrix.	Efter Zostavax eller vattkoppsvaccin: vänta 1 år före Shingrix (i undantag minst 2 mån). Ingen varicellaserologi behövs.
+FALL: Kvinna 40 år med typ 1-diabetes vill ha Shingrix. Ålder <50 – ja eller nej?	Ja – indikation från 18 år vid kronisk sjukdom (diabetes, njur-/lungsjukdom) eller immunpåverkan, samt den som haft vattkoppor under första levnadsåret. 0/2 mån, IM.
+FALL: Kund har aktiv bältros och vill ha Shingrix idag 'så det inte kommer tillbaka'.	Shingrix ges när bältrosutslagen är utläkta – inte under pågående utbrott.

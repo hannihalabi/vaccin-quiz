@@ -1,0 +1,17 @@
+Vilket vaccin ges mot japansk encefalit och hur?	Ixiaro, IM (SC med sämre immunsvar) [Japansk encefalit & gula febern, lathund s. 39]
+Vilken dos Ixiaro ges barn under 3 år?	Halv dos — Halv dos hos barn under 3 år! [Japansk encefalit & gula febern, lathund s. 39]
+Vilket Ixiaro-schema gäller 2 månader–64 år?	0/4 veckor — Snabb: 18–64 år dag 0/7. [Japansk encefalit & gula febern, lathund s. 39]
+Vilken mygga sprider japansk encefalit?	Culex — Tycker om rent flytande vatten (risfält). [Japansk encefalit & gula febern, lathund s. 39]
+Vilket JE-vaccin användes i Sverige innan 2011 och kan boostras med Ixiaro?	Green Cross JE-vax [Japansk encefalit & gula febern, lathund s. 39]
+Vilket JE-vaccin är ej kompatibelt med Ixiaro?	Imojev (ChimeriVax-JE) — Ixiaro finns enbart i Nordamerika och Europa. [Japansk encefalit & gula febern, lathund s. 39]
+Vilken ålder gäller för Stamaril?	≥9 mån; extradoser 9 mån–1 år; från 2 år 1 dos [Japansk encefalit & gula febern, lathund s. 40]
+Hur ges Stamaril?	IM eller SC; levande vaccin, behöver blandas [Japansk encefalit & gula febern, lathund s. 40]
+Vilken mygga sprider gula febern?	Aedes aegypti — Dödlighet 10–30 %. [Japansk encefalit & gula febern, lathund s. 40]
+Hur länge gäller vaccinskydd mot gula febern från 2 års ålder?	Livslångt (från 11 juli 2016 enligt WHO IHR) [Japansk encefalit & gula febern, lathund s. 40]
+Hur länge gäller intyg för gula febern hos personer med HIV?	10 år [Japansk encefalit & gula febern, lathund s. 40]
+Vad innebär ”Valid from” på gula febern-intyget?	Vaccinationsdatum + 10 dagar efter primärvaccination [Japansk encefalit & gula febern, lathund s. 40]
+Vilka kontraindikationer nämns för Stamaril?	Graviditet/amning, MS, thymussjukdom, nedsatt immunförsvar — Personer med äggallergi: bedömas av allergikunnig läkare. [Japansk encefalit & gula febern, lathund s. 40]
+Vad gäller för revaccination av barn som fick gula febern före 2 års ålder?	Revaccination efter 2 års ålder inför ny resa; minst 1 år mellan doserna och barnet >2 år [Japansk encefalit & gula febern, lathund s. 3]
+FALL: Student 22 år, avresa till Bolivia om 3 veckor. Behöver gula febern och MMR. Fick Stamaril på annan klinik för 10 dagar sedan. Kan hon få MMR idag?	Nej – YF och MMR: samma dag eller ≥4 v mellanrum. Vid tidsbrist: MMR så sent som möjligt men ≥14 dagar före avresa → men då gäller YF-intyget bara 1 år (inte livslångt). Det är alltid ett bakjourärende. MMR sänker svaret på andra levande vacciner.
+FALL: Kund vaccineras mot gula febern idag och flyger om 7 dagar till ett land med krav på intyg.	Intyget gäller ('valid from') först 10 dagar efter primärvaccination → kan nekas inresa. Informera; kortare tid än 10 dagar till inresa är ett problem. Från 2 års ålder livslångt skydd/intyg.
+FALL: 1-åring fick Stamaril för 13 månader sedan; familjen åker igen till område med krav.	Barn vaccinerade 9–24 mån: intyget gäller max 1 år → nu ogiltigt. Revaccinera (≥1 års intervall och barnet ska ha fyllt 2 år → här 2 år och 1 mån → ok). Efter den dosen livslångt.

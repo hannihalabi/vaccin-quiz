@@ -1,0 +1,15 @@
+Hur många stammar täcker Prevenar20 (PCV20)?	20 — Från 6 veckors ålder; 1 dos; IM, ej SC. [Pneumokocker, lathund s. 24]
+Hur många stammar täcker Capvaxive (PCV21)?	21 — Från 18 år; täcker ungefär 84 % av IPD-fallen hos vuxna ≥50 år. [Pneumokocker, lathund s. 24]
+Hur ges Prevenar20 och Capvaxive?	IM, skall EJ ges SC [Pneumokocker, lathund s. 24]
+Vilket vaccin rekommenderar VD för betalande kunder som önskar pneumokockvaccination?	Prevenar20 eller Capvaxive till personer 50+ [Pneumokocker, lathund s. 24]
+Hur lång tid ska det gå efter tidigare konjugatvaccin (PCV10/13/15) innan PCV20/PCV21?	Minst 1 år — Vid särskilda medicinska behov kan kortare intervall övervägas, min 8 veckor (bakjourkontakt). [Pneumokocker, lathund s. 24]
+När kan konjugatvaccin ges efter tidigare PPV23 (Pneumovax)?	Tidigast 1 år efter senaste PPV23-dosen [Pneumokocker, lathund s. 24]
+Vilket är kortaste rekommenderade intervall mellan olika konjugatvacciner?	8 veckor (kräver bakjourkontakt) [Pneumokocker, lathund s. 24]
+Hur många stammar täcker Pneumovax (PPV23) och hur ges det?	23 stammar, IM (SC likvärdigt skydd) [Pneumokocker, lathund s. 25]
+Hur länge varar skyddet efter Pneumovax?	Ca 5 år — Hyporespons vid upprepade vaccinationer; FHM rekommenderar boostring vart 5:e år för riskgrupper. [Pneumokocker, lathund s. 25]
+Vilket intervall gäller mellan Shingrix och Pneumovax?	7 dagars mellanrum om det går; kan principiellt ges samma tillfälle [Pneumokocker, lathund s. 25]
+Vilka tillhör ”mycket hög risk” för allvarlig pneumokocksjukdom?	Aspleni/hypospleni, nedsatt immunförsvar, likvorläckage, nefrotiskt syndrom, cochleaimplantat, cystisk fibros [Pneumokocker, lathund s. 25]
+Vilket tillägg ges till personer med aspleni/hypospleni eller mycket grav immunbrist?	Pneumovax tidigast 2 månader efter Prevenar20/Capvaxive, därefter revaccination vid 5 år [Pneumokocker, lathund s. 25]
+Vilka räknas som ökad risk för allvarlig pneumokocksjukdom från 2 års ålder?	65 år, kronisk hjärt-/lung-/lever-/njursjukdom, diabetes, tidigare IPD, alkohol/narkotikaberoende, rökare, svetsare [Pneumokocker, lathund s. 25]
+FALL: Man 66 år fick Pneumovax på vårdcentralen för 7 månader sedan. Vill nu ha Prevenar20.	PCV tidigast 1 år efter senaste PPV23 → vänta 5 månader. (Kortare intervall, minst 8 v, bara vid särskilt medicinskt behov och efter bakjourkontakt.)
+FALL: Man 50 år, splenektomerad efter trafikolycka. Vilka vacciner?	Pneumokocker: Prevenar20/Capvaxive, sedan Pneumovax tidigast 2 mån efter, revaccination Pneumovax efter 5 år. Meningokocker: ACWY + Bexsero (splenektomerade = riskgrupp). Influensa årligen. Hib enligt nationella riktlinjer.

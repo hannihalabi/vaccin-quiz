@@ -1,0 +1,27 @@
+Vid vilken ålder ges Dos 1 av rotavirusvaccin i BVP?	6 veckor — Dos 2: 3 mån, dos 3: 5 mån. [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vid vilka åldrar ges difteri, stelkramp, kikhosta och polio (DTP-polio) dos 1–3?	3, 5 och 12 månader — Dos 4 vid 5 år, dos 5 i årskurs 8–9 (ej polio). [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner ges vid 18 månaders ålder i BVP?	MPR dos 1 — MPR dos 2 i åk 1–2. [Barn & barnvaccinationsprogrammet, lathund s. 13]
+När ges HPV-vaccinet i BVP?	Årskurs 5 [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner ges i BVP vid 3, 5 och 12 månaders ålder men INTE vid 5 år?	Hib, hepatit B och pneumokocker [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Från vilken ålder kan hepatit B-vaccin, BCG och rabiesvaccin ges?	Från födseln [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner har åldersgränsen 2 månader?	Ixiaro, Nimenrix, ImovaxPolio [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner kan ges från 6 månader?	Vaxigrip, Fluarix, Influvac — MMR off-label och hepatit A i undantag som extradoser. [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner har åldersgränsen 9 månader?	Stamaril och MMR — Vattkoppsvaccin i undantag som extrados. [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner har åldersgränsen 12 månader?	Hepatit A, Twinrix, vattkoppsvaccin, TBE-vacciner [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner har åldersgränsen 2 år?	Fluenz, TyphimVi, Dukoral, Vaxchora [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilken åldersgräns har Qdenga (enligt barntabellen)?	4 år — WHO rekommenderar dock från 6 år. [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilket vaccin har åldersgränsen 5 år?	Vivotif [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilken åldersgräns gäller för Gardasil?	9 år [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Vilka vacciner har åldersgränsen 12 år?	Ixchiq och Comirnaty [Barn & barnvaccinationsprogrammet, lathund s. 13]
+Hur räknas MPR-dos givet vid 6–11 månader vid resa utanför Sverige?	Som extrados – ordinarie doser ges vid 18 mån och 6 år [Barn & barnvaccinationsprogrammet, lathund s. 2]
+Vattkoppsvaccin 9–11 månader vid exponering/hög risk – hur räknas dosen och vilket intervall till nästa?	Räknas som extrados; minst 3 månader till nästa dos [Barn & barnvaccinationsprogrammet, lathund s. 2]
+Hepatit A-vaccination vid 6–11 månader – vad gäller?	Räknas som extrados; grundvaccinering startas om med dos 1 efter 12 mån ålder [Barn & barnvaccinationsprogrammet, lathund s. 2]
+Gula febern-vaccin till barn 9–24 månader: vad gäller intyg och revaccination?	Intyg gäller högst 1 år; vid revaccination minst 1 års intervall och barnet ska ha fyllt 2 år [Barn & barnvaccinationsprogrammet, lathund s. 2]
+Från vilket datum införs vattkoppsvaccin i barnvaccinationsprogrammet?	1 januari 2027 [Barn & barnvaccinationsprogrammet, lathund s. 2]
+När ges dos 1 och dos 2 av vattkoppsvaccin i BVP?	Dos 1 vid 18 månader på BVC, dos 2 i årskurs 1–2 [Barn & barnvaccinationsprogrammet, lathund s. 2]
+Vilka barn omfattas av ordinarie vattkoppsvaccination i BVP?	Barn födda den 1 juli 2025 eller senare [Barn & barnvaccinationsprogrammet, lathund s. 2]
+Vad gäller ikappvaccination mot vattkoppor?	Barn och ungdomar upp till och med 17 år; planerad start 1 mars 2027, pågår under flera år [Barn & barnvaccinationsprogrammet, lathund s. 2]
+FALL: Barn fött 1 augusti 2025 och syskon fött 1 mars 2025 – vem får vattkoppsvaccin i BVP?	Ordinarie BVP (från 1 jan 2027): barn födda 1 juli 2025 eller senare → yngsta syskonet får dos 1 vid 18 mån på BVC, dos 2 i åk 1–2. Äldsta (född mars 2025) omfattas av ikappvaccinationen (upp t.o.m. 17 år, planerad start 1 mars 2027).
+FALL: Barn 8 år med Kawasaki som står på Trombyl. Föräldrarna vill ha Fluenz och vattkoppsvaccin.	Salicylater: Fluenz – ej salicylater 4 v efter (Reyes syndrom); vattkoppsvaccin – undvik salicylater 3–5 dagar före till 6 v efter. Barnet kan inte sluta → välj Vaxigrip (inaktiverat) och diskutera vattkoppsvaccin med behandlande läkare.
+FALL: Tvillingar 4 mån ska få MMR, Stamaril och BCG inför resa. Vad måste du fråga först?	Före levande vaccin till barn <1 år: har PKU-prov/nyföddhetsscreening tagits enligt rutin + övriga immunbristfrågor; dokumentera, bakjour vid avvikande svar. OCH: MMR (off-label) först från 6 mån och Stamaril från 9 mån → ingen av dem ges vid 4 mån. BCG kan ges från födseln (<7 år via BVC).
+FALL: Föräldrar vill ge Alvedon till 1-åringen 1 timme före vaccinationen.	Paracetamol ska inte ges i förväg (kan sänka immunsvaret) – ok efteråt vid behov. Undantag Bexsero. Spädbarn: sockerlösning är effektiv smärtlindring.
